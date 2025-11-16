@@ -1,11 +1,11 @@
-🚗 IoT-Enhanced Road Safety System
-Real-Time Hazard Detection & Collision Avoidance using Arduino Nano 33 IoT, ESP32-C3 & MQTT
+# 🚗 IoT-Enhanced Road Safety System
+*Real-Time Hazard Detection & Collision Avoidance using Arduino Nano 33 IoT, ESP32-C3 & MQTT*
 
 This project builds a distributed IoT road-safety system capable of detecting hazardous curves and slopes in real time. It uses ultrasonic sensing, MQTT-based communication, and dual microcontroller nodes to monitor and transmit distance data across locations.
 
 The system provides remote situational awareness, real-time warnings, and device-to-device communication using MQTT and Telegraf pipelines.
 
-🔧 Key Features
+## 🔧 **Key Features**
 
 Real-time obstacle/distance detection using ultrasonic sensors
 
@@ -21,11 +21,11 @@ Embedded C/C++ based firmware for both microcontrollers
 
 Multi-node architecture for distributed safety monitoring
 
-📡 System Architecture
+## 📡 **System Architecture**
 
 ![Block Diagram](https://www.linkedin.com/in/arya-chandrawanshi/details/projects/1557259656/multiple-media-viewer?profileId=ACoAADWTCr8ByM0Kch8XgZjoaautjyjLOXIjhy4&treasuryMediaId=1736724047779&type=IMAGE&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_media_list_details_modal%3B%2F4zo61x4T8ibkf9b7TtJLg%3D%3D)
 
-🛠 Hardware Components
+## 🛠 **Hardware Components**
 
 Arduino Nano 33 IoT
 
@@ -39,7 +39,7 @@ MQTT Broker (Mosquitto)
 
 Telegraf for data logging
 
-🔄 Data Flow
+## 🔄 **Data Flow**
 
 Ultrasonic sensor measures distance
 
@@ -57,7 +57,7 @@ Data displayed on OLED-2 for remote monitoring
 
 ![Data Flow]([images/data_flow.png](https://media.licdn.com/dms/image/v2/D4D2DAQHtSjuBaLZEdQ/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1736723313412?e=1763935200&v=beta&t=2Wk5AYKJdu3_Gt6I82bC2QpD2orto_ReWs54cMSDpJA))
 
-⚙️ System Development Workflow
+## ⚙️ **System Development Workflow**
 1️⃣ Sensor Testing
 
 Verified ultrasonic sensor accuracy using Arduino IDE serial output.
@@ -86,19 +86,19 @@ Subscribed to MQTT topic, received data, formatted output.
 
 Displayed synchronized readings on OLED-2 for remote situational awareness.
 
-🖼 Images & Output Screens
+## 🖼 **Images & Output Screens**
 
 ![Setup Image]([images/setup.jpg](https://media.licdn.com/dms/image/v2/D4D2DAQHtSjuBaLZEdQ/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1736723313412?e=1763935200&v=beta&t=2Wk5AYKJdu3_Gt6I82bC2QpD2orto_ReWs54cMSDpJA))
+
 ![Output OLED]([images/output_oled.jpg](https://media.licdn.com/dms/image/v2/D4D2DAQEZk6SMBBzRzg/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1736723294593?e=1763935200&v=beta&t=4QaagtPmbPYdPriaRKO75ltH1g81xYr3qzmWRTRyhSw))
+
 ![Telegraf Log]([images/telegraf.png](https://media.licdn.com/dms/image/v2/D4D2DAQF0214u_gfhYg/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1736723277611?e=1763935200&v=beta&t=g1uF73mSuXwSPZQsCyjBc72veIC2BqrcGAIkqR2j8tA))
 
-🎥 Demo Video
+## 🎥 **Demo Video**
 
-Place video in Google Drive or YouTube and link it:
+[▶️ Watch Demo Video]((https://drive.google.com/file/d/1m4aW_Lvw3T7ZtSN38elrjcLQm01NmuEU/view))
 
-[▶️ Watch Demo Video]([YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1m4aW_Lvw3T7ZtSN38elrjcLQm01NmuEU/view))
-
-🧠 Technical Stack
+## 🧠 **Technical Stack**
 
 Languages: Embedded C, C++
 
@@ -110,7 +110,8 @@ Tools: Arduino IDE, Telegraf, Mosquitto MQTT
 
 Displays: SSD1306 OLED Modules
 
-📂 Repository Structure
+## 📂 **Repository Structure**
+```
 iot-road-safety/
  ├── arduino_nano_33_iot/         # Firmware for sensor node
  ├── esp32_c3_node/               # Firmware for remote display node
@@ -121,8 +122,9 @@ iot-road-safety/
  │     └── system_notes.pdf
  ├── README.md
  └── LICENSE
+```
 
-🚀 Future Improvements
+## 🚀 **Future Improvements**
 
 Add GPS for location-based hazard reporting
 
