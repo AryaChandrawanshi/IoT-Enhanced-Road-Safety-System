@@ -96,7 +96,7 @@ Displayed synchronized readings on OLED-2 for remote situational awareness.
 
 ## 🎥 **Demo Video**
 
-[▶️ Watch Demo Video]((https://drive.google.com/file/d/1m4aW_Lvw3T7ZtSN38elrjcLQm01NmuEU/view))
+[▶️ Watch Demo Video](https://drive.google.com/file/d/1m4aW_Lvw3T7ZtSN38elrjcLQm01NmuEU/view)
 
 ## 🧠 **Technical Stack**
 
